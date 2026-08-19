@@ -24,7 +24,7 @@ prose is not. State it in the book, on the page, not in a footnote.
 
 This is the hardest of the three and the most worth doing. It is also the
 one where the AI will quietly invent things — see
-[Rules for the AI](../instructions/AIBLE-INSTRUCTIONS-template.md).
+[Rules for the AI](https://github.com/micro-FPGA/AIBLE/blob/main/instructions/AIBLE-INSTRUCTIONS-template.md).
 
 ---
 
