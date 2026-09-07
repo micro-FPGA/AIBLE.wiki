@@ -3,5 +3,5 @@
 * Claude/Code - works
 * mistral - does not seem to work
 
-# submitting without GitHub account
+# Submitting without GitHub account
 Create the AIBLE.PDF and README.md and send them to [mail](mailto:antti.lukats@gmail.com)
