@@ -5,4 +5,4 @@
 * other - not tested
 
 # Submitting without GitHub account
-Create the AIBLE.PDF and README.md and send them to [mail](mailto:antti.lukats@gmail.com)
+Create the AIBLE.PDF and README.md and send them to [E-mail](mailto:antti.lukats@gmail.com)
